@@ -1,3 +1,7 @@
 {
-  "url": "http://k8s-onlinebo-boutique-acadca723c-808370092.us-east-1.elb.amazonaws.com"
+  "student_id": "ALT/SOE/BAR/026/0110",
+  "full_name": "akhigbe sadiq abodiamhe",
+  "aws_account_id": "112859066309",
+  "github_repo": "https://github.com/abodiamhe/project-bedrock",
+  "store_url": "http://k8s-onlinebo-boutique-acadca723c-808370092.us-east-1.elb.amazonaws.com"
 }
