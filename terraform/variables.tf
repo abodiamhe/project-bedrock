@@ -21,3 +21,12 @@ variable "budget_email" {
   type        = string
   default     = "akhigbesadiq@gmail.com" # change to your real email
 }
+
+variable "github_repo_id" {
+  type    = string
+  default = "1497840832" # change to your real repo id
+}
+variable "github_owner_id" {
+  type    = string
+  default = "114923763" # change to your real owner id
+}
